@@ -22,6 +22,8 @@ As I enter my “old man” phase of gaming, I’ve played the 1v1 triumvirate: 
 
 I like JRPGs, roguelikes (i.e., Tales of Maj’eyal), and action-adventure games (i.e., Yakuza, Dragon’s Dogma). I’m horrifically bad at platformers and shmups but I really enjoy them.
 
+{% include youtube-iframe.html id="featured-video" list="PLCDVmNZldQMQ" autoplay=true shuffle=true %}
+
 # The Legend
 
 My 6v6 Team Fortress 2 competitive history started in TWL where I was a benchwarmer with The Mathackers, mostly playing entirely separate pick-up games as learning and training. I did some benchwarming in CEVO and fooling around in UGC, but ESEA was the big leagues and where I actually did things.
@@ -51,6 +53,7 @@ We made playoffs! We didn’t win playoffs, unfortunately, and more veteran play
 - ESEA-IM Season 20: ESEA Can’t Melt Steel Teams/MAD LUGUBRIOUS as Demoman
 
 Last season before retirement. We probably should have played in Open one more time, but we were all keen to take a shot at what life would be like in IM. It sucked for us pretty hard, but we got the experience. Unfortunately, we all decided that we’d be calling it quits with TF2 in general outside of pubbing, since our college lives were coming to a close and we’d have to start working.
-That guy in the Shazbowl
+
+- That guy in the Shazbowl
 
 During my hiatus, I represented the rag-tag group of /v/irgins (/v/ users from 4chan) in the “Shazbowl” for Tribes: Ascend as Demoman/Engineer. Had fun.
